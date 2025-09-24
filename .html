@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>صفحتي مع Bootstrap</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container text-center mt-5">
+    <h1 class="text-primary">مرحبا بك</h1>
+    <p class="lead"> صفحة تجريبية باستخدام Bootstrap</p>
+
+    <!-- العداد -->
+    <h2 id="counter" class="my-3">0</h2>
+
+    <!-- الزر -->
+    <button id="btn" class="btn btn-success btn-lg">زر تجريبي</button>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- كود JavaScript -->
+  <script>
+    let count = 0;
+    const counterElement = document.getElementById("counter");
+    const btn = document.getElementById("btn");
+
+    btn.addEventListener("click", () => {
+      count++;
+      counterElement.textContent = count;
+    });
+  </script>
+</body>
+</html>
